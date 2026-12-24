@@ -24,6 +24,9 @@ Text is sent in code page Windows-1252 (so €, é, ë and friends work). Image 
 
 Not supported: Bluetooth Classic-only printers, and the "cat"-style mini printers that use their own protocol instead of ESC/POS.
 
+![mp](img/MobilePrinter.png)
+
+
 ## Requirements
 
 - iPhone with iOS 26 or later
@@ -34,7 +37,7 @@ Not supported: Bluetooth Classic-only printers, and the "cat"-style mini printer
 1. Clone the repository and open `ThermoJot.xcodeproj` in Xcode.
 2. Select the **ThermoJot** target → **Signing & Capabilities** and change two things:
    - **Team:** pick your own Apple ID (a free one works).
-   - **Bundle Identifier:** change `com.matchmakers.ThermoJot` to something of your own, for example `com.yourname.ThermoJot`. Bundle IDs are unique, so the original can't be used by anyone else.
+   - **Bundle Identifier:** change `com.somebody.ThermoJot` to something of your own, for example `com.yourname.ThermoJot`. Bundle IDs are unique, so the original can't be used by anyone else.
 3. Connect your iPhone, select it as the run destination and press **⌘R**.
 4. First time only: turn on **Developer Mode** on the iPhone (Settings → Privacy & Security, at the bottom; it appears after Xcode has seen the phone). With a free Apple ID, also trust your developer profile under Settings → General → VPN & Device Management.
 
@@ -54,12 +57,15 @@ With a free Apple ID the app keeps working for 7 days; run it from Xcode again t
 
 ThermoJot collects no data. Your text stays on your iPhone and is only sent to your own printer.
 
+![mp](img/ThermoJot.png)
+
+
 ## Feedback
 
-Found a bug or have an idea? Open an issue, or mail info@match-makers.eu.
+Open an issue if you found a bug or have an idea!
 
 ## License
 
-MIT © 2026 Roland van Straten, MatchMakers. See [LICENSE](LICENSE).
+MIT Copyright ©2026 by Roland van Straten. See [LICENSE](LICENSE).
 
 ESC/POS is a trademark of Seiko Epson Corporation.
