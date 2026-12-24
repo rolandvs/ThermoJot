@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Xcode – personal settings and build output
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.xcarchive
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Local backups
+*.tar.gz
